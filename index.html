@@ -26,6 +26,7 @@
   
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="style.premium2.css">
+  <link rel="stylesheet" href="style.faang.css">
   
   <script type="application/ld+json">
     {
@@ -50,6 +51,7 @@
 </head>
 <body class="theme-dark">
   <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- NAVIGATION -->
   <nav class="navbar" aria-label="Main navigation">
@@ -63,13 +65,14 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#achievements">Achievements</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
       
       <div class="nav-actions">
-        <a href="assets/resume/Vishal Sharma Resume v12.pdf" class="nav-resume btn-resume-premium" download="Vishal-Sharma-Resume.pdf" aria-label="Download Resume PDF">
+        <a href="assets/resume/Vishal-Sharma-Resume.pdf" class="nav-resume btn-resume-premium" download="Vishal-Sharma-Resume.pdf" aria-label="Download Resume PDF">
           <i data-lucide="download" aria-hidden="true"></i>
           <span>Resume</span>
         </a>
@@ -86,6 +89,7 @@
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#achievements">Achievements</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
@@ -103,17 +107,17 @@
           <p class="eyebrow">
             <span class="status-dot"></span> Open to SDE Internships &amp; Full-Time 2027 Opportunities
           </p>
-          <h1>Building resilient, high-throughput <span>backend systems.</span></h1>
+          <h1>Building resilient, high-throughput<span class="hero-gradient-line">backend systems.</span></h1>
           <p class="hero-lede">
-            I am <strong>Vishal Sharma</strong>, a backend engineer specializing in Java, Spring Boot, Redis, PostgreSQL, and distributed architectures. I engineer sub-5ms middleware, thread-safe APIs, and secure multi-tier enterprise platforms.
+            I am <strong>Vishal Sharma</strong>, a Java and Spring Boot backend developer (B.Tech CSE, 2027) who builds distributed rate limiters, secured commerce APIs with JWT and OAuth 2.0, and AI-integrated systems &mdash; backed by 400+ DSA problems solved across LeetCode, CodeChef, and Codeforces.
           </p>
           
           <div class="hero-actions">
-            <a href="assets/resume/Vishal Sharma Resume v12.pdf" class="button button-primary btn-resume-premium" download="Vishal-Sharma-Resume.pdf">
+            <a href="assets/resume/Vishal-Sharma-Resume.pdf" class="button button-primary btn-resume-premium" download="Vishal-Sharma-Resume.pdf">
               <span>Download Resume</span>
               <i data-lucide="arrow-down-to-line" aria-hidden="true"></i>
             </a>
-            <a href="assets/resume/Vishal Sharma Resume v12.pdf" class="button button-secondary" target="_blank" rel="noopener">
+            <a href="assets/resume/Vishal-Sharma-Resume.pdf" class="button button-secondary" target="_blank" rel="noopener">
               <span>View Resume</span>
               <i data-lucide="file-text" aria-hidden="true"></i>
             </a>
@@ -171,8 +175,8 @@
       <div class="container">
         <div class="proof-grid">
           <article class="proof-item reveal">
-            <strong class="metric-value" data-count="377" data-suffix="+">377+</strong>
-            <span>DSA Problems Solved (Codolio/LeetCode)</span>
+            <strong class="metric-value" data-count="400" data-suffix="+">400+</strong>
+            <span>DSA Problems Solved (LC &bull; CC &bull; CF)</span>
           </article>
           <article class="proof-item reveal highlight-proof">
             <strong class="metric-value" data-prefix="Rank " data-count="48">Rank 48</strong>
@@ -191,8 +195,8 @@
             <span>Active Coding Days (555 Submissions)</span>
           </article>
           <article class="proof-item reveal">
-            <strong class="metric-value" data-count="6">6</strong>
-            <span>Contests Attended (LC &bull; CC &bull; CF)</span>
+            <strong class="metric-value" data-prefix="PR #" data-count="337">PR #337</strong>
+            <span>Merged Open Source Contribution (Orka)</span>
           </article>
         </div>
       </div>
@@ -214,7 +218,7 @@
         
         <div class="about-content reveal">
           <p class="about-lead">
-            I am a 4th-year Computer Science undergraduate (graduating 2027) focused on building enterprise-grade backend infrastructure. My foundation centers on Java, Spring Boot, Spring Security, Redis, and relational database modeling with PostgreSQL. Having solved <strong>377+ algorithm problems</strong> and led a 6-engineer team to a Top 50 national finish at the Smart India Hackathon, I approach system development with an analytical, fail-safe mindset.
+            I am a Computer Science undergraduate (graduating 2027) focused on building production-grade backend systems with Java, Spring Boot, Spring Security, JPA, Redis, and PostgreSQL. Having solved <strong>400+ algorithm problems</strong>, led a 6-member team to a Top 50 national finish at the Smart India Hackathon, and merged open-source contributions into a live project (Orka, PR #337), I approach system development with an analytical, fail-safe mindset.
           </p>
           
           <div class="principles-grid">
@@ -273,9 +277,9 @@
             </div>
             <h3>Languages</h3>
             <div class="tag-list">
-              <span>Java (Core &amp; Advanced)</span>
+              <span>Java (8 / 17 / 21)</span>
+              <span>Python</span>
               <span>SQL</span>
-              <span>JavaScript (ES6+)</span>
               <span>Data Structures &amp; Algorithms</span>
             </div>
           </article>
@@ -285,17 +289,16 @@
               <span class="skill-icon"><i data-lucide="server-cog" aria-hidden="true"></i></span>
               <span class="skill-index">02</span>
             </div>
-            <h3>Backend &amp; Frameworks</h3>
+            <h3>Backend &amp; Security</h3>
             <div class="tag-list">
               <span>Spring Boot</span>
               <span>Spring MVC</span>
-              <span>Spring Security</span>
               <span>Spring Data JPA</span>
-              <span>Hibernate ORM</span>
-              <span>RESTful APIs</span>
-              <span>Apache Kafka</span>
-              <span>Microservices</span>
-              <span>Swagger / OpenAPI</span>
+              <span>Hibernate</span>
+              <span>REST APIs</span>
+              <span>JWT</span>
+              <span>OAuth 2.0</span>
+              <span>RBAC</span>
             </div>
           </article>
 
@@ -308,9 +311,9 @@
             <div class="tag-list">
               <span>PostgreSQL</span>
               <span>MySQL</span>
-              <span>Redis (Caching &amp; Rate Limiting)</span>
-              <span>MongoDB</span>
+              <span>Redis</span>
               <span>H2 Database</span>
+              <span>Schema Design &amp; Indexing</span>
             </div>
           </article>
 
@@ -319,45 +322,46 @@
               <span class="skill-icon"><i data-lucide="shield-check" aria-hidden="true"></i></span>
               <span class="skill-index">04</span>
             </div>
-            <h3>Security &amp; Distributed Systems</h3>
+            <h3>Security &amp; Auth</h3>
             <div class="tag-list">
-              <span>JWT (JSON Web Tokens)</span>
-              <span>OAuth 2.0 (Google, GitHub)</span>
-              <span>Role-Based Access Control (RBAC)</span>
+              <span>Spring Security</span>
+              <span>Stateless JWT Filters</span>
+              <span>Google &amp; GitHub OAuth 2.0</span>
+              <span>Role-Based Access Control</span>
             </div>
           </article>
 
           <article class="skill-card reveal" style="--card-accent: #f5a623">
             <div class="skill-card-header">
-              <span class="skill-icon"><i data-lucide="sparkles" aria-hidden="true"></i></span>
+              <span class="skill-icon"><i data-lucide="wrench" aria-hidden="true"></i></span>
               <span class="skill-index">05</span>
             </div>
-            <h3>Applied AI &amp; LLMs</h3>
-            <div class="tag-list">
-              <span>Groq API (LLaMA 3)</span>
-              <span>Gemini API</span>
-              <span>OpenAI API</span>
-              <span>Prompt Engineering</span>
-              <span>Amazon Q</span>
-              <span>MCP</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal" style="--card-accent: #e879a0">
-            <div class="skill-card-header">
-              <span class="skill-icon"><i data-lucide="wrench" aria-hidden="true"></i></span>
-              <span class="skill-index">06</span>
-            </div>
-            <h3>DevOps &amp; Testing</h3>
+            <h3>Tools &amp; Testing</h3>
             <div class="tag-list">
               <span>Docker</span>
               <span>Git &amp; GitHub</span>
               <span>Maven</span>
               <span>JUnit 5</span>
               <span>Mockito</span>
-              <span>Postman API Testing</span>
-              <span>Vercel &amp; Render</span>
-              <span>CI/CD Basics</span>
+              <span>Postman</span>
+              <span>Swagger / OpenAPI</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="--card-accent: #e879a0">
+            <div class="skill-card-header">
+              <span class="skill-icon"><i data-lucide="sparkles" aria-hidden="true"></i></span>
+              <span class="skill-index">06</span>
+            </div>
+            <h3>Additional Exposure</h3>
+            <div class="tag-list">
+              <span>Apache Kafka</span>
+              <span>Microservices</span>
+              <span>MongoDB</span>
+              <span>AWS</span>
+              <span>JavaScript (ES6) &bull; React &bull; HTML &bull; CSS</span>
+              <span>Groq / Gemini / OpenAI APIs</span>
+              <span>MCP Server</span>
             </div>
           </article>
         </div>
@@ -385,7 +389,7 @@
               </div>
               <h3>Distributed Rate Limiter Service</h3>
               <p class="featured-card-desc">
-                High-throughput API rate-limiting middleware built in Spring Boot and Redis to mitigate traffic spikes and prevent cascading service outages. Engineered with Redis Lua scripts for atomic token evaluation under sub-5ms latency across horizontally scaled instances.
+                Rate-limiting service built in Java, Spring Boot, and Redis to prevent API abuse across multiple backend instances. Implements Token Bucket and Sliding Window algorithms with configurable limits, atomic Redis operations that stay race-free under concurrent traffic, and HTTP 429 responses when a limit is exceeded.
               </p>
               <div class="tag-list">
                 <span>Java</span>
@@ -394,6 +398,7 @@
                 <span>PostgreSQL</span>
                 <span>Docker</span>
                 <span>JUnit 5</span>
+                <span>Swagger / OpenAPI</span>
               </div>
             </div>
             
@@ -416,18 +421,18 @@
                 <span class="badge badge-purple">Enterprise Backend</span>
                 <span class="live-pulse"><i></i> Live &bull; Spring Boot &bull; React</span>
               </div>
-              <h3>E-Commerce Platform</h3>
+              <h3>E-Commerce Backend System</h3>
               <p class="featured-card-desc">
-                Full-stack store with Spring Boot, React, JWT, and Google/GitHub OAuth 2.0. Implements 3-tier RBAC, ACID-compliant checkout, a normalized PostgreSQL schema, and a Groq-powered customer support chatbot.
+                Full-stack store application with Spring Boot, Spring MVC, React, and PostgreSQL managing products, carts, and user orders through REST APIs. Login is secured with Spring Security, JWT, and Google/GitHub OAuth 2.0 with role checks so only authorized admins can modify products &mdash; and frontend caching plus background pre-fetching cut cold-start wait time from ~50s to under 100ms.
               </p>
               <div class="tag-list">
                 <span>Java</span>
                 <span>Spring Boot</span>
+                <span>Spring MVC</span>
                 <span>React</span>
                 <span>JWT</span>
                 <span>OAuth 2.0</span>
                 <span>PostgreSQL</span>
-                <span>Groq API</span>
               </div>
             </div>
             
@@ -454,9 +459,9 @@
                 <span class="badge badge-blue">AI &amp; Productivity</span>
                 <span class="live-pulse"><i></i> Live &bull; Spring Boot &bull; Groq API</span>
               </div>
-              <h3>AlgoPush &mdash; AI LeetCode GitHub Sync</h3>
+              <h3>AlgoPush &mdash; AI-Powered LeetCode Automation</h3>
               <p class="featured-card-desc">
-                Chrome extension backed by Spring Boot that auto-commits accepted LeetCode solutions to GitHub with AI-generated complexity breakdowns, SHA-256 duplicate detection, and organized Markdown READMEs.
+                Chrome extension backed by a Spring Boot backend that automatically commits solved LeetCode solutions to the user's GitHub repositories. GitHub OAuth 2.0 and JWT let users pick target repos and organize submissions by difficulty and topic, while the Groq API generates solution explanations, time/space complexity notes, and a README for each submission.
               </p>
               <div class="tag-list">
                 <span>Java</span>
@@ -495,6 +500,79 @@
       </div>
     </section>
 
+    <!-- EXPERIENCE & OPEN SOURCE SECTION -->
+    <section id="experience" class="section experience-xp-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-kicker">04 / Experience &amp; Open Source</p>
+            <h2>Shipped work beyond <span>personal projects.</span></h2>
+          </div>
+          <p>Industry developer simulations and merged open-source contributions in production codebases.</p>
+        </div>
+
+        <div class="xp-grid">
+          <article class="featured-card xp-card reveal" style="--card-accent: var(--blue)">
+            <div class="featured-card-top">
+              <div class="project-overline">
+                <span class="badge badge-blue">Software Engineering Virtual Experience</span>
+                <span class="program-date">2026</span>
+              </div>
+              <h3>JPMorgan Chase &amp; Co. <span class="xp-amp">&times;</span> Forage</h3>
+              <p class="xp-role">Backend Engineering Simulation</p>
+              <p class="featured-card-desc">
+                Built a Spring Boot service that processes transaction events through Apache Kafka and persists them to an H2 database using Spring Data JPA &mdash; modeling the event-driven data pipelines used in real financial systems.
+              </p>
+              <div class="tag-list">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>Apache Kafka</span>
+                <span>Spring Data JPA</span>
+                <span>H2</span>
+              </div>
+            </div>
+            <div class="featured-card-footer">
+              <a href="https://www.linkedin.com/posts/sharma-vishal-1abc_softwareengineering-springboot-kafka-share-7447202162872365056-4SpF/" target="_blank" rel="noopener" class="button button-secondary">
+                <i data-lucide="badge-check" aria-hidden="true"></i>
+                <span>View Credential</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="featured-card xp-card reveal" style="--card-accent: var(--green)">
+            <div class="featured-card-top">
+              <div class="project-overline">
+                <span class="badge badge-gold">Open Source Contributor</span>
+                <span class="program-date">Merged PR #337 &bull; 2026</span>
+              </div>
+              <h3>Orka <span class="xp-amp">&mdash;</span> Open Source</h3>
+              <p class="xp-role">Failure Recovery &amp; Automated Testing</p>
+              <p class="featured-card-desc">
+                Improved session-title failure recovery with accessible error handling, retry functionality, and automated UI tests. The contribution was reviewed and merged into Orka as pull request #337 — linked directly below.
+              </p>
+              <div class="tag-list">
+                <span>Error Handling</span>
+                <span>Retry Logic</span>
+                <span>Accessibility</span>
+                <span>Automated UI Tests</span>
+                <span>Code Review</span>
+              </div>
+            </div>
+            <div class="featured-card-footer">
+              <a href="https://github.com/quaylabshq/orka/pull/337" target="_blank" rel="noopener" class="button button-secondary">
+                <i data-lucide="git-pull-request" aria-hidden="true"></i>
+                <span>View Merged PR #337</span>
+              </a>
+              <a href="https://github.com/sharmaVishal2" target="_blank" rel="noopener" class="button button-secondary">
+                <i data-lucide="github" aria-hidden="true"></i>
+                <span>GitHub Profile</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- SYSTEM DESIGN IN ACTION SECTION (hidden from nav, kept for dialog context) -->
     <section id="systems" class="section systems-section" style="display:none" aria-hidden="true">
       <div class="container systems-grid">
@@ -512,7 +590,7 @@
             <div>
               <h3>Distributed Rate Limiting &amp; State Synchronization</h3>
               <p>
-                Implemented atomic Redis Lua scripts in the <strong>Distributed Rate Limiter</strong> to execute token deductions in a single roundtrip, preventing race conditions across multi-instance clusters.
+                Implemented atomic Redis operations in the <strong>Distributed Rate Limiter</strong> so counter increments and TTL refreshes execute without race conditions, keeping request counts consistent across multi-instance clusters.
               </p>
             </div>
             <i data-lucide="gauge" aria-hidden="true"></i>
@@ -615,7 +693,7 @@
             <h3>JPMorgan Chase &amp; Co. Software Engineering Experience</h3>
             <p class="program-issuer">JPMorgan Chase &amp; Co. &bull; Forage</p>
             <p class="program-desc">
-              Completed practical developer program focused on backend microservice integration, financial data stream processing, and reliability testing using Java and JUnit.
+              Built a Spring Boot service that processes transaction events using Apache Kafka and persists them in H2 with Spring Data JPA, practicing financial data pipeline engineering, reliability testing with Java and JUnit.
             </p>
             <div class="tag-list">
               <span>Java</span>
@@ -669,7 +747,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-kicker">04 / Achievements</p>
+            <p class="section-kicker">05 / Achievements</p>
             <h2>Competitive signals &amp; <span>recognition.</span></h2>
           </div>
           <p>Verified rankings, national milestones, and industry certifications.</p>
@@ -714,7 +792,7 @@
             <div>
               <p class="ach-mini-label">LeetCode &bull; 2026</p>
               <h4>200 Days Badge</h4>
-              <p>1,425 rating &bull; 73-day max streak &bull; 377+ problems solved</p>
+              <p>1,425 rating &bull; 73-day max streak &bull; 400+ problems solved</p>
             </div>
           </article>
 
@@ -723,7 +801,7 @@
             <div>
               <p class="ach-mini-label">JPMorgan Chase &bull; Forage &bull; 2026</p>
               <h4>SWE Virtual Experience</h4>
-              <p>Backend microservice integration &bull; Java &bull; JUnit</p>
+              <p>Kafka event processing &bull; H2 + Spring Data JPA &bull; Java</p>
             </div>
           </article>
 
@@ -739,9 +817,9 @@
           <article class="ach-mini-card reveal">
             <span class="ach-mini-icon"><i data-lucide="rocket" aria-hidden="true"></i></span>
             <div>
-              <p class="ach-mini-label">IIT Bombay &bull; NEC 2024</p>
-              <h4>AIR 102 &mdash; National Entrepreneurship Challenge</h4>
-              <p>Ranked 102 out of 4,000+ colleges nationwide</p>
+              <p class="ach-mini-label">IIT Bombay &bull; NEC</p>
+              <h4>Rank 46 (2025) &amp; AIR 102 (2026)</h4>
+              <p>National Entrepreneurship Challenge &bull; 4,000+ colleges nationwide</p>
             </div>
           </article>
         </div>
@@ -789,7 +867,7 @@
 
           <div class="codolio-stats">
             <div class="codolio-stat">
-              <strong class="metric-value" data-count="377">377</strong>
+              <strong class="metric-value" data-count="400">400</strong>
               <span>Total Problems Solved</span>
               <small>Across LeetCode &amp; Platforms</small>
             </div>
@@ -813,7 +891,7 @@
           <!-- VERIFIED DIFFICULTY BREAKDOWN -->
           <div class="dsa-breakdown-card">
             <div class="dsa-header">
-              <h4>DSA Difficulty Breakdown (377 Solved)</h4>
+              <h4>DSA Difficulty Breakdown (400+ Solved)</h4>
               <span class="badge badge-blue">LeetCode 100 Days Badge (2026)</span>
             </div>
             
@@ -864,7 +942,7 @@
     <section class="section timeline-section" id="education">
       <div class="container timeline-layout">
         <div class="section-intro reveal">
-          <p class="section-kicker">05 / Education</p>
+          <p class="section-kicker">06 / Education</p>
           <h2>Academic <span>foundation.</span></h2>
           <p>Core computer science fundamentals paired with dedicated backend systems engineering.</p>
         </div>
@@ -875,6 +953,7 @@
             <div>
               <h3>B.Tech in Computer Science &amp; Engineering</h3>
               <p>Dr. Ambedkar Institute of Technology for Divyangjan (AKTU), Kanpur &bull; Expected Graduation: 2027 &bull; CGPA: 7.04 / 10</p>
+              <p class="timeline-course">Relevant Coursework: Data Structures &amp; Algorithms, OOP, System Design, DBMS, Operating Systems, Computer Networks</p>
             </div>
           </li>
           <li>
@@ -892,12 +971,12 @@
     <section id="contact" class="section contact-section">
       <div class="container contact-layout">
         <div class="contact-copy reveal">
-          <p class="section-kicker">06 / Contact &amp; Connect</p>
+          <p class="section-kicker">07 / Contact &amp; Connect</p>
           <h2>Let's build something <span>exceptional together.</span></h2>
           <p>
             I am actively seeking Software Engineer internships and full-time 2027 SDE graduate opportunities where I can contribute to high-scale backend services, learn from seasoned engineers, and build impactful infrastructure.
           </p>
-          <a href="assets/resume/Vishal Sharma Resume v12.pdf" class="btn-resume-text" download="Vishal-Sharma-Resume.pdf">
+          <a href="assets/resume/Vishal-Sharma-Resume.pdf" class="btn-resume-text" download="Vishal-Sharma-Resume.pdf">
             <i data-lucide="download" aria-hidden="true"></i>
             <span>Download My Resume (PDF)</span>
           </a>

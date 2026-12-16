@@ -319,3 +319,49 @@ hydrateProjectDialogs();
 
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
+
+function hydrateScrollProgress() {
+  const bar = document.querySelector(".scroll-progress");
+  if (!bar) return;
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - doc.clientHeight;
+    const ratio = max > 0 ? Math.min((window.scrollY || doc.scrollTop) / max, 1) : 0;
+    bar.style.transform = `scaleX(${ratio})`;
+  };
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
+  }, { passive: true });
+  window.addEventListener("resize", update, { passive: true });
+  update();
+}
+
+function hydrateCardEffects() {
+  if (reduceMotion || window.matchMedia("(hover: none)").matches) return;
+  const cards = document.querySelectorAll(
+    ".skill-card, .featured-card, .xp-card, .principle-card, .achievement-card, .program-card, .ach-mini-card"
+  );
+  cards.forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      card.style.setProperty("--mx", `${x}px`);
+      card.style.setProperty("--my", `${y}px`);
+      const rotateX = ((y / rect.height) - 0.5) * -2.6;
+      const rotateY = ((x / rect.width) - 0.5) * 2.6;
+      card.style.transform = `translateY(-6px) perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+    }, { passive: true });
+    card.addEventListener("pointerleave", () => {
+      card.style.transform = "";
+    });
+  });
+}
+
+hydrateScrollProgress();
+hydrateCardEffects();
